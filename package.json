@@ -1,9 +1,7 @@
 {
   "name": "zenn-content",
+  "packageManager": "bun@1.4.5",
   "devDependencies": {
     "zenn-cli": "^0.5.0"
-  },
-  "volta": {
-    "node": "26.13.1"
   }
 }
